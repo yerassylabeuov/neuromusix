@@ -1,1 +1,1 @@
-![Neuromusix GUI](gui.png)
+![Neuromusix GUI](GUI.png)
